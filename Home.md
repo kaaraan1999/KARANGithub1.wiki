@@ -40,3 +40,13 @@
 >git reset --soft: nos deja el archivo en add, esta en verde pero el commit desaparece.
 >
 >![](https://i.stack.imgur.com/qRAte.jpg)
+>
+>git fetch: bajamos el archivo a la rama origin master.
+>
+>git pull: es una fusion entre el fetch y el merge ya que descarga el archivo al directorio y hace el merge con la rama en la que estes. Para tener el repositorio en la rama master hay que hacer el checkout a la rama master y hacer el merge con el.
+>
+>mkdir nombre del directorio: sirve para crear un nuevo directorio en el lugar en el que estemos.
+>
+>git rm -r one-of-the-directories: elminar un directorio que no queramos.
+>Ejemplo:
+>![](https://cdn-13.anonfile.com/X2N9da94n5/31e481a6-1571906961/etcc.png)
