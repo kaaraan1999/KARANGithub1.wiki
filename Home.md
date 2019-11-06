@@ -51,4 +51,4 @@
 >Ejemplo:
 >![](https://cdn-13.anonfile.com/X2N9da94n5/31e481a6-1571906961/etcc.png)
 >
->git remote add origin (link): enlaza el directorio de github con el git bash. (equivalente a hacer git clone --link-- con >un repositorio vacio)
+>git remote add origin (link): enlaza el directorio de github con el git bash. (equivalente a hacer git clone --link-- con un repositorio vacio)
